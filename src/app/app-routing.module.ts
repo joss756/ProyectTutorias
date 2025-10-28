@@ -45,7 +45,8 @@ const routes: Routes = [
       {
         path: 'solicitudes/editar/:id',
         component: EditarComponent,
-        canActivate: [RoleGuardEstudiante]
+        canActivate: [RoleGuardEstudiante],
+        data: { renderMode: 'server'}
       },
 
       // ADMINISTRADOR

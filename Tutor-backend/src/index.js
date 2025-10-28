@@ -46,8 +46,8 @@ app.get('/ping', async (req, res) => {
 const PORT = process.env.PORT || 3000;
 database.sync()
   .then(() => {
-    console.log('✔️ Modelos sincronizados');
-    app.listen(PORT, () => console.log(`🚀 Backend corriendo en http://localhost:${PORT}`));
+    console.log(' Modelos sincronizados');
+    app.listen(PORT, () => console.log(` Backend corriendo en http://localhost:${PORT}`));
   })
-  .catch(err => console.error('❌ Error al sincronizar modelos:', err));
+  .catch(err => console.error(' Error al sincronizar modelos:', err));
 

@@ -8,7 +8,10 @@ import { EditarMateriaComponent } from './editar-materia/editar-materia.componen
 const routes: Routes = [
   { path: '',           component: ListarMateriasComponent },
   { path: 'crear',      component: CrearMateriaComponent  },
-  { path: 'editar/:id', component: EditarMateriaComponent }
+  { path: 'editar/:id', component: EditarMateriaComponent,
+    data: { renderMode: 'server' } // This ensures the component is rendered on the server
+   },
+
 ];
 
 @NgModule({
